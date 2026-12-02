@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1062,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-154",
+  "project": "finance-broker-adelaide-signs-you-need-9d7e77b75ccd70ac4b0e1512",
+  "parent_t1_ref": "adelaidefinancebroker-012",
+  "node_role": "buffer",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance broker adelaide signs you need",
+  "intended_url": "https://aumedia.neocities.org/finance-broker-adelaide-signs-you-need-9d7e77b75ccd70ac4b0e1512/",
+  "tier": "T2",
+  "writeback_nonce": "4ccfe2d258b48e99",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/finance-broker-adelaide-012/",
+      "anchor": "https://sites-e470-1.web.app/finance-broker-adelaide-012/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
